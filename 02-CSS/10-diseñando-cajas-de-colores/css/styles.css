@@ -1,0 +1,32 @@
+body{
+  background-color: #F4F4F4;
+}
+
+h1{
+  text-align: center;
+}
+
+.color-box{
+  width: 150px;
+  height: 150px;
+}
+
+.color1{
+  background-color: #6c5ce7;
+}
+
+.color2{
+  background-color: rgb(52, 152, 219)
+}
+
+.color3{
+  background-color: grey;
+}
+
+.color4{
+  background-color: hsl(120, 70%, 50%)
+}
+
+.color5{
+  background-color: red;
+}
