@@ -98,7 +98,39 @@ textarea {
   background-color: midnightblue;
 }
 
-.volver a:hover {
-  background-color: brown;
-  color: burlywood;
+.volver {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.volver .btn-volver {
+  background-color: white;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.volver .btn-volver:hover {
+  background-color: #eee;
+}
+
+.volver .btn-portfolio {
+  background-color: #6c5ce7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.volver .btn-portfolio:hover {
+  background-color: #4834d4;
 }

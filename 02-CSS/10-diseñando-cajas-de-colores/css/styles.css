@@ -1,37 +1,91 @@
-body{
-  background-color: #F4F4F4;
+* {
+  box-sizing: border-box;
 }
 
-h1{
+body {
+  background-color: #F4F4F4;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
   text-align: center;
 }
 
-.color-box{
-  width: 150px;
-  height: 150px;
+/* ACA ESTA LA CLAVE PARA QUE QUEDEN AL LADO */
+.color-grid {
+  display: flex; /* las pone una al lado de la otra */
+  gap: 20px; /* el espacio entre cajas */
+  justify-content: center; /* las centra */
+  flex-wrap: wrap; /* si no entran en el celu, bajan solas */
+  max-width: 900px;
+  margin: 30px auto;
 }
 
-.color1{
+.color-box {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+}
+
+.color1 {
   background-color: #6c5ce7;
 }
 
-.color2{
-  background-color: rgb(52, 152, 219)
+.color2 {
+  background-color: rgb(52, 152, 219);
 }
 
-.color3{
+.color3 {
   background-color: grey;
 }
 
-.color4{
-  background-color: hsl(120, 70%, 50%)
+.color4 {
+  background-color: hsl(120, 70%, 50%);
 }
 
-.color5{
+.color5 {
   background-color: red;
 }
 
-.volver a:hover {
-  background-color: brown;
-  color: burlywood;
+/* BOTONES VOLVER */
+.volver {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Botón normal */
+.volver .btn-volver {
+  background-color: white;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.volver .btn-volver:hover {
+  background-color: #eee;
+}
+
+/* Botón destacado - VOLVER AL PORTFOLIO */
+.volver .btn-portfolio {
+  background-color: #6c5ce7; /* mismo violeta de tu caja 1, queda combinado */
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+}
+
+.volver .btn-portfolio:hover {
+  background-color: #4834d4;
 }

@@ -36,20 +36,15 @@ input, select, textarea {
   font-size: 16px;
 }
 
-input:first-of-type {
-  border-radius: 15px;
-  background-color: #f9f9ff;
-}
-
-input:invalid, select:invalid, textarea:invalid {
+input:user-invalid, select:user-invalid, textarea:user-invalid {
   border-color: red;
 }
 
-input:valid, select:valid, textarea:valid {
+input:user-valid, select:user-valid, textarea:user-valid {
   border-color: green;
 }
 
-input:focus, textarea:focus {
+input:focus, textarea:focus, select:focus {
   border-color: #4a90e2;
   outline: none;
 }
@@ -74,13 +69,6 @@ input:focus, textarea:focus {
   width: auto;
 }
 
-.radio-group input[type="radio"]:checked {
-  border-color: #4a90e2;
-  background-color: #4a90e2;
-  box-shadow: 0 0 5px #4a90e2;
-}
-
-.radio-group input[type="radio"]:checked + span,
 .radio-group label:has(input:checked) {
   color: #4a90e2;
   font-weight: bold;
@@ -102,7 +90,39 @@ button:hover {
   background-color: #4a90e2;
 }
 
-.volver a:hover {
-  background-color: brown;
-  color: burlywood;
+.volver {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.volver .btn-volver {
+  background-color: white;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.volver .btn-volver:hover {
+  background-color: #eee;
+}
+
+.volver .btn-portfolio {
+  background-color: #6c5ce7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.volver .btn-portfolio:hover {
+  background-color: #4834d4;
 }

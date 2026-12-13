@@ -75,7 +75,29 @@ a {
   color: #dfdfe2;
 }
 
+.volver {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.volver a {
+  background-color: #2a2a3d;
+  color: #cdd6f4;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  transition: 0.2s;
+}
+
 .volver a:hover {
-  background-color: brown;
-  color: burlywood;
+  background-color: #7c5cff;
+  color: white;
+  border-color: #7c5cff;
 }

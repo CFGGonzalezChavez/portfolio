@@ -61,19 +61,37 @@ body {
 
 .volver {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  padding-bottom: 40px;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
 }
 
-.volver a {
-  color: rebeccapurple;
+.volver .btn-volver {
+  background-color: white;
+  color: #333;
   text-decoration: none;
   font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
 }
 
-.volver a:hover {
-  color: purple;
-  text-decoration: underline;
+.volver .btn-volver:hover {
+  background-color: #eee;
+}
+
+.volver .btn-portfolio {
+  background-color: #6c5ce7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.volver .btn-portfolio:hover {
+  background-color: #4834d4;
 }
